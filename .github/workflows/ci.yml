@@ -90,7 +90,7 @@ jobs:
         id: node
         run: echo "major=$(grep -oP '^ARG NODE_IMAGE=node:\K\d+' Dockerfile)" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ steps.node.outputs.major }}
           # no npm cache: this workflow publishes, and a restored cache is a poisoning path (zizmor).
